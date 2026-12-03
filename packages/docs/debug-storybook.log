@@ -1,0 +1,31 @@
+[10:27:46.666] [INFO] storybook v10.6.8
+[10:27:47.916] [DEBUG] Getting package.json info for C:/GIT PASTE/react/10-design-system/packages/docs/package.json...
+[10:27:48.933] [DEBUG] Could not determine @babel/preset-env version in use. In case of runtime errors with @babel/preset-env, you may need to set the babelRemoveBugfixes feature flag in your `main.ts` file.
+[10:27:51.710] [INFO] Starting...
+[10:27:53.246] [DEBUG] Starting preview..
+[10:27:53.877] [WARN] 🚨 Unable to index ./src/stories/CheckBox.stories.tsx:
+  SyntaxError: Identifier 'CheckBox' has already been declared. (2:24)
+    at constructor (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/_node-chunks/chunk-MSOQFVP5.js:12167:21)
+    at Parser.raise (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/_node-chunks/chunk-MSOQFVP5.js:16360:71)
+    at TypeScriptScopeHandler.declareName (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/_node-chunks/chunk-MSOQFVP5.js:15168:51)
+    at Parser.declareNameFromIdentifier (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/_node-chunks/chunk-MSOQFVP5.js:17014:20)
+    at Parser.checkIdentifier (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/_node-chunks/chunk-MSOQFVP5.js:17011:126)
+    at Parser.checkLVal (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/_node-chunks/chunk-MSOQFVP5.js:16978:16)
+    at Parser.finishImportSpecifier (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/_node-chunks/chunk-MSOQFVP5.js:20984:21)
+    at Parser.parseImportSpecifier (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/_node-chunks/chunk-MSOQFVP5.js:21069:21)
+    at Parser.parseImportSpecifier (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/_node-chunks/chunk-MSOQFVP5.js:18595:220)
+    at Parser.parseNamedImportSpecifiers (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/_node-chunks/chunk-MSOQFVP5.js:21052:38)
+[10:27:53.890] [ERROR] Failed to build the preview
+[10:27:53.895] [ERROR] Error: Unable to index ./src/stories/CheckBox.stories.tsx
+    at _StoryIndexGenerator.getIndexAndStats (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/core-server/index.js:17055:15)
+    at async _StoryIndexGenerator.getIndex (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/core-server/index.js:17044:13)
+    at async BasicMinimalPluginContext.config (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/@storybook/builder-vite/dist/_node-chunks/chunk-SWQVQT7E.js:188:19)
+    at async runConfigHook (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/vite/dist/node/chunks/node.js:38201:15)
+    at async resolveConfig (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/vite/dist/node/chunks/node.js:37607:11)
+    at async _createServer (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/vite/dist/node/chunks/node.js:24755:65)
+    at async Module.start (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/@storybook/builder-vite/dist/index.js:1793:17)
+    at async storybookDevServer (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/core-server/index.js:8584:59)
+    at async buildOrThrow (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/core-server/index.js:7269:12)
+    at async buildDevStandalone (file:///C:/GIT%20PASTE/react/10-design-system/node_modules/storybook/dist/core-server/index.js:9546:41)
+[10:27:53.900] [WARN] Broken build, fix the error above.
+You may need to refresh the browser.

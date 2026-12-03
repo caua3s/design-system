@@ -1,0 +1,31 @@
+import type { StoryObj, Meta } from '@storybook/react-vite'
+import { Avatar, AvatarProps } from '@ignite-ui/react'
+
+
+export default {
+    title: 'Data display/Avatar',
+    component: Avatar,
+
+     args: {
+        src: 'https://github.com/caua3s.png',
+        alt: 'caua santos', 
+     },
+      argTypes: {
+            src: {
+                control: {
+                    type: 'text',
+                }
+            }
+        },
+} as Meta<AvatarProps>
+
+export const Primary: StoryObj<AvatarProps> = {
+    
+}
+
+export const WithFallback: StoryObj<AvatarProps> = {
+   args: {
+    src: undefined,
+   }
+}
+
