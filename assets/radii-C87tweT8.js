@@ -1,0 +1,3 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{i as t,r as n}from"./react-DITjJg24.js";import{t as r}from"./jsx-runtime-MKhVqBIO.js";import{a as i,o as a}from"./blocks-Dsfvi3oN.js";import{a as o,s}from"./dist-C0abPPcz.js";import{n as c,t as l}from"./TokensGrid-5g-7m4hm.js";function u(e){let n={h1:`h1`,...t(),...e.components};return(0,f.jsxs)(f.Fragment,{children:[(0,f.jsx)(i,{title:`Tokens/Radii`}),`
+`,(0,f.jsx)(n.h1,{id:`radii`,children:`Radii`}),`
+`,(0,f.jsx)(l,{tokens:s,hasRemValue:!0})]})}function d(e={}){let{wrapper:n}={...t(),...e.components};return n?(0,f.jsx)(n,{...e,children:(0,f.jsx)(u,{...e})}):u(e)}var f;function p(){return(p=e((()=>{f=r(),n(),a(),c(),o()})))()}p();export{d as default};

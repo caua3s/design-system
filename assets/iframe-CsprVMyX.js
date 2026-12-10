@@ -1,0 +1,1 @@
+import{t as e}from"./iframe-MdVj19v4.js";e();
