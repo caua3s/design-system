@@ -20,6 +20,13 @@ const config: StorybookConfig = {
     getAbsolutePath('@storybook/addon-docs'),
     "@storybook/addon-a11y"
   ],
-  "framework": getAbsolutePath('@storybook/react-vite')
+  "framework": getAbsolutePath('@storybook/react-vite'),
+  viteFinal: (config, {configType}) =>{
+    if(configType == 'PRODUCTION') {
+      config.base = '/design-system/'
+    }
+
+    return config
+  }
 };
 export default config;
